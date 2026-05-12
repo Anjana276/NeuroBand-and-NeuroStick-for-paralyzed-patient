@@ -7,12 +7,12 @@
 MPU6050 mpu;
 
 // 🔹 WiFi
-#define WIFI_SSID "Preethi"
-#define WIFI_PASSWORD "Preethi456"
+#define WIFI_SSID "YOUR_Wifi__NAME"
+#define WIFI_PASSWORD "WIFI_PASSWORD"
 
 // 🔹 Firebase
-#define API_KEY "AIzaSyBZiXSTelPZDgvFL3KWJb9DnOuolKrtdx8"
-#define DATABASE_URL "https://rehabcare-2026-default-rtdb.firebaseio.com"
+#define API_KEY "YOUR__FIREBASE__API"
+#define DATABASE_URL "YOUR__FIREBASE_DATABASE__URL"
 
 FirebaseData fbdo;
 FirebaseAuth auth;
